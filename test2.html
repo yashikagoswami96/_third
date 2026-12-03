@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.container {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+header {
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.middle {
+    display: flex;
+    gap: 10px;
+}
+
+.sidebar {
+    grid-column: 1 / 2;
+    background-color: lightpink;
+    padding: 40px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.content {
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.box1 {
+    background-color: lightgreen;
+    padding: 25px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.box2 {
+    background-color: lightgoldenrodyellow;
+    padding: 25px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+footer {
+    background-color: lavender;
+    padding: 20px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+    <header>Header</header>
+        <div class="middle">
+            <div class="sidebar">Sidebar</div>
+            <div class="content">
+                <div class="box1">Content 1</div>
+                <div class="box2">Content 2</div>
+            </div>
+        </div>
+        <footer>Footer</footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+.container {
+    width: 80%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+header {
+    grid-column: 1 / 4;
+    background-color: lightskyblue;
+    padding: 20px;
+    text-align: center;
+}
+.sidebar {
+    grid-column: 1 / 2;
+    background-color: lightpink;
+    padding: 40px;
+    text-align: center;
+}
+main {
+    grid-column: 2 / 4;
+    background-color: lightgreen;
+    padding: 40px;
+    text-align: center;
+}
+.box1 {
+    background-color: lightgoldenrodyellow;
+    padding: 30px;
+    text-align: center;
+}
+.box2 {
+    background-color: lavenderblush;
+    padding: 30px;
+    text-align: center;
+}
+.box3 {
+    background-color: lightcyan;
+    padding: 30px;
+    text-align: center;
+}
+footer {
+    grid-column: 1 / 4;
+    background-color: lightgray;
+    padding: 20px;
+    text-align: center;
+}
+</style>
+</head>
+<body>
+    <h2>Grid Layout</h2>
+    <div class="container">
+        <header>Header</header>
+        <div class="sidebar">Sidebar</div>
+        <main>Main Content</main>
+        <div class="box1">Box 1</div>
+        <div class="box2">Box 2</div>
+        <div class="box3">Box 3</div>
+        <footer>Footer</footer>
+    </div>
+</body>
+</html>
